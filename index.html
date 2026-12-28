@@ -120,6 +120,40 @@ h1{font-size:min(20.6vw,15.6svh);color:var(--fucsia);line-height:.84}
 fieldset{border:0;padding:0;min-width:0}legend{font-weight:700;margin-bottom:9px;padding:0}
 @media(min-width:900px){.roles{grid-template-columns:1fr 1fr}.roles .fo{height:100svh}.roles .tx{align-content:center;padding:70px var(--m)}}
 
+/* cajas de roles */
+.cajas{padding:0 var(--m) 92px}.cajas h3{font-size:38px;margin-bottom:18px}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:26px 14px}
+.pack{text-align:left;display:grid;gap:5px;align-content:start;padding:0;font-size:18px;line-height:1.2}
+.pack span{position:relative;display:block;aspect-ratio:1;margin-bottom:12px}.pack img{border-radius:20px;border:5px solid var(--crema)}
+.pack .mas{position:absolute;right:-6px;bottom:-12px;line-height:50px;text-align:center;font-style:normal}
+.pack .pre{font-family:"Lilita One";font-weight:400;color:var(--cacao)}
+@media(min-width:900px){.cajas{grid-column:1/-1;padding-top:64px}.packs{grid-template-columns:repeat(4,1fr);gap:28px}.pack{font-size:21px}}
+
+/* tortas personalizadas */
+.tortas{position:relative;background:var(--cacao);color:var(--crema)}
+.tcab{padding:70px var(--m) 28px}.tcab p{font-size:19px;max-width:34ch;margin-top:12px}
+.tfo{position:relative;height:56svh;overflow:hidden}
+.tfo img{position:absolute;inset:0;opacity:0;transform:scale(1.12);transition:opacity .5s,transform 1.4s var(--sale);object-position:50% 72%}
+.tfo img.on{opacity:1;transform:none}
+.ttx{padding:24px var(--m) 100px;display:grid;gap:22px;justify-items:start}
+.ttx fieldset{width:100%}.ttx .chico{font-size:16px}
+.tdec{display:flex;gap:12px;overflow-x:auto;margin:0 calc(var(--m)*-1);padding:4px var(--m) 8px;scrollbar-width:none}
+.tdec button{flex:0 0 92px;font-size:15px;line-height:1.15;font-weight:700;padding:0;display:grid;gap:8px;justify-items:center;align-content:start;text-align:center;color:inherit}
+.tdec img{width:88px;height:88px;border-radius:50%;border:4px solid #fff6dc55;object-position:50% 58%}
+.tdec [aria-pressed=true] img{border-color:var(--naranja)}
+.vista{position:sticky;top:0;z-index:4;width:calc(100% + var(--m)*2);margin:0 calc(var(--m)*-1);padding:16px var(--m) 14px;background:var(--fucsia);display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center;font-size:19px;line-height:1.25}
+.vista b{display:block;font:400 27px/1.05 "Lilita One";margin-bottom:3px}
+.corte{height:112px;display:grid;grid-template-rows:14px 1fr 13px 1fr 13px 1fr;border-radius:16px 16px 5px 5px;overflow:hidden;box-shadow:0 8px 0 -2px var(--glas)}
+.corte u{background:#fffaf0}
+.corte s{background:radial-gradient(circle,var(--sp) 2px,#0000 2.6px) 3px 2px/15px 11px,var(--s)}
+.corte em{background:radial-gradient(circle,var(--rp) 3px,#0000 3.7px) 0 0/17px 13px,var(--r)}
+.arma2>*{animation:capa .42s var(--sale) both}.arma2>:nth-child(5){animation-delay:.05s}.arma2>:nth-child(4){animation-delay:.1s}.arma2>:nth-child(3){animation-delay:.15s}.arma2>:nth-child(2){animation-delay:.2s}.arma2>:nth-child(1){animation-delay:.25s}
+@keyframes capa{from{transform:translateY(-120px)}}
+.tono button{display:inline-flex;align-items:center;gap:9px;padding-left:9px}.tono i{width:26px;height:26px;border-radius:50%;border:2px solid #fff6dc;flex:none}
+.tortas .chips [aria-pressed=true]{background:var(--crema);color:var(--cacao);border-color:var(--crema)}.tortas .chips [aria-pressed=true] i{border-color:var(--cacao)}
+@media(min-width:900px){.tortas{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr}.tfo{position:sticky;top:0;height:100svh;grid-area:1/1/3/2}.tcab,.ttx{grid-column:2}.tcab{padding:90px var(--m) 30px}.ttx{padding:0 var(--m) 110px}.tdec{flex-wrap:wrap;margin:0;padding:0}.vista{position:static;width:100%;margin:0;border-radius:24px;padding:20px;grid-template-columns:190px 1fr;font-size:22px}.vista b{font-size:36px}.corte{height:150px}}
+@media(max-height:480px){.vista{position:static}}
+
 /* vitrina de la casa */
 .casa{position:relative;background:var(--glas);padding:78px 0 96px}
 .casa .cab{padding:0 var(--m) 30px}.casa .cab p{margin-top:12px;font-size:19px;max-width:34ch}
@@ -176,7 +210,7 @@ dialog::backdrop{background:#46221acc}
 <p class="demo">Muestra: todavía no es la página oficial</p>
 <main>
 <section class="portada" id="arriba">
- <div class="fotos"><img class="on" src="img/e_fresas.webp" alt="Fresas cubiertas en chocolate"><img data-s="img/e_tartaleta.webp" alt="Mini tartaletas con frutilla"><img data-s="img/e_brownie.webp" alt="Mini brownies en su caja"><img data-s="img/e_pavlova.webp" alt="Mini pavlovas con frutilla"></div>
+ <div class="fotos"><img class="on" src="img/e_fresas.webp" alt="Fresas cubiertas en chocolate"><img data-s="img/e_tartaleta.webp" alt="Mini tartaletas con frutilla"><img data-s="img/e_brownie.webp" alt="Mini brownies en su caja"><img data-s="img/e_pavlova.webp" alt="Mini pavlovas con frutilla"><img data-s="img/t_fresas2.webp" alt="Torta de chocolate con crema y frutillas"></div>
  <div class="glas"><b></b><svg viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V34C392 62 372 60 368 34C364 14 346 16 343 40C340 88 312 88 310 44C308 20 290 20 287 38C284 58 264 56 261 36C257 14 238 18 236 46C233 102 203 100 201 50C199 24 181 22 177 40C173 62 154 60 151 36C148 16 130 18 127 44C123 84 97 82 95 42C93 20 76 18 72 34C67 56 50 54 46 32C42 14 26 20 23 48C19 74 4 70 0 50Z"/></svg></div>
  <div class="grag" aria-hidden="true"><i style="--c:#ec3fa9;left:78%;top:4%"></i><i style="--c:#eda13f;left:90%;top:15%;--x:-9px;animation-delay:-2s"></i><i style="--c:#ec3fa9;left:5%;top:36%;animation-delay:-3s"></i><i style="--c:#eda13f;left:44%;top:39%;--x:-7px;animation-delay:-1s"></i></div>
  <div class="tit"><h1>Fabiana’s Sweets</h1><p>Desde un antojo de Bs 8 hasta la mesa de toda tu fiesta.</p></div>
@@ -197,7 +231,18 @@ dialog::backdrop{background:#46221acc}
  <div class="tx"><h2>Roles de canela</h2><p>Suaves, enrollados y con el topping que se te antoje.</p>
  <fieldset><legend>Tamaño</legend><div class="chips" id="tam"><button data-v="Mini" aria-pressed="true">Mini</button><button data-v="Grande" aria-pressed="false">Grande</button></div></fieldset>
  <fieldset><legend>Topping</legend><div class="chips" id="top"></div></fieldset>
- <button class="btn" id="addrol" style="background:var(--cacao)"></button></div></section>
+ <button class="btn" id="addrol" style="background:var(--cacao)"></button></div>
+ <div class="cajas"><h3>O por caja</h3><div class="packs" id="packs"></div></div></section>
+
+<section class="tortas" id="tortas" style="--b:#46221a"><i class="blonda"></i>
+ <div class="tcab"><h2>Tu torta, a tu gusto</h2><p>Elegí cómo la querés por fuera y qué lleva adentro.</p></div>
+ <div class="tfo" id="tfo"></div>
+ <div class="ttx">
+ <fieldset><legend>Decoración parecida a</legend><div class="tdec" id="tdec"></div></fieldset>
+ <div class="vista"><div class="corte" id="corte" aria-hidden="true"></div><p id="tdice" aria-live="polite"></p></div>
+ <fieldset><legend>Bizcocho</legend><div class="chips tono" id="tsab"></div></fieldset>
+ <fieldset><legend>Relleno</legend><div class="chips tono" id="trel"></div></fieldset>
+ <button class="btn" id="addtorta">Agregar mi torta</button><p class="chico">Fabiana te confirma el precio por WhatsApp.</p></div></section>
 
 <section class="casa" id="casa" style="--b:#e9b6de"><i class="blonda"></i><div class="cab"><h2>Para la casa</h2><p>Queques, tortas y antojos para compartir, o para vos nomás.</p></div><div class="vit" id="vit"></div></section>
 
@@ -219,16 +264,24 @@ const TEL='59162000368',$=s=>document.querySelector(s),$$=s=>[...document.queryS
 const E=[['e_fresas','Fresas cubiertas en chocolate',50,175],['e_brownie','Mini brownies',36,110],['e_donas','Mini donas personalizadas',50,125],['e_tartaleta','Mini tartaletas',50,125],['e_flan','Mini flanes',25,200],['e_pavlova','Mini pavlovas',50,150],['e_choco','Chocolates rellenos',50,250],['e_tiramisu','Mini tiramisú',50,180],['e_pie','Mini pie de limón',50,125],['cupcakes','Cupcakes personalizados',12,90],['cakepops','Cake pops personalizados',12,90],['e_paletas','Paletas de oreo personalizadas',25,100],['e_mousse','Shots de mousse de frutilla',50,170],['e_redvelvet','Shots de torta red velvet',50,195],['e_shotcheese','Shots de cheesecake de frutos rojos',50,195],['e_oreo','Shots de oreo',50,180],['e_tresleches','Shots de tres leches',50,185],['e_shotpie','Shots de pie de limón',50,190],['e_chocotorta','Shots de chocotorta',25,125],['e_maracuya','Mousse de maracuyá',40,190],['e_carlota','Mini carlotas',50,185],['e_cuadrados','Cuadrados de red velvet',40,190],['e_minicheese','Mini cheesecake',15,190],['e_cakerv','Mini cake de red velvet',12,220],['e_zanahoria','Mini cake de zanahoria',12,220],['e_galletas','Mini galletas',100,200]],
 S=[['s_miga','Mini sándwich de miga, jamón y queso',40,250],['s_pollo','Mini sándwich de pollo',40,250],['s_tartaleta','Mini tartaletas de pollo',50,200],['s_pizza','Mini pizzas',50,150]],
 C=[['tresleches','Torta tres leches','Para 15 a 20 personas',[['',180]],1],['queque_choco','Queque de chocolate','',[['',40]]],['nido','Queque de nido','',[['',40]]],['vainilla','Queque de vainilla','Simple',[['',25]]],['brownie','Brownie clásico','',[['',8]]],
-['cheese','Cheesecake entero','Elegí el sabor',[['Maracuyá',180],['Mora',180],['Limón',180],['Frutilla',180],['Dulce de leche',160],['Frutos rojos',160],['Oreo',null]],1],['cheese_porcion','Porción de cheesecake','',[['Dulce de leche',20],['Oreo',20],['Frutos rojos',20]]],['brownie_rv','Brownie red velvet','',[['',8]]],['mousse','Mousse de frutilla','',[['Chico',8],['Grande',15]]],['carlota','Carlota de limón','',[['',12]]],
-['rosca','Rosca de rollos de canela','Para 6 a 8 personas',[['',75]],1],['mini_donas','8 mini donas','Con topping a elección',[['',15]]],['pie','Pie de limón','Para 8 a 12 personas',[['',90]]],['torta_brownie','Torta brownie','8 a 10 porciones',[['',120]]],['galletas','Galletas grandes','',['Red velvet','Nido','Oreo','Chispas de chocolate','Rellena de cheesecake','Rellena de pie de limón','Rellena de Nutella'].map(x=>[x,null])]],
-T=['Clásico','Oreo','Nutella','Nutella y oreo','Dulce de leche','Nutefresa','Chocolate','Frutos rojos'];
+['cheese','Cheesecake entero','Elegí el sabor',[['Maracuyá',180],['Mora',180],['Limón',180],['Frutilla',180],['Dulce de leche',160],['Frutos rojos',160],['Oreo helado',200],['Oreo horneado',160]],1],['cheese_porcion','Porción de cheesecake','',[['Dulce de leche',20],['Oreo',20],['Frutos rojos',20]]],['brownie_rv','Brownie red velvet','',[['',8]]],['mousse','Mousse de frutilla','',[['Chico',8],['Grande',15]]],['carlota','Carlota de limón','',[['',12]]],
+['rosca','Rosca de rollos de canela','Para 6 a 8 personas',[['',75]],1],['mini_donas','8 mini donas','Con topping a elección',[['',15]]],['pie','Pie de limón','Para 8 a 12 personas',[['',90]]],['torta_brownie','Torta brownie','8 a 10 porciones',[['',120]]],['galletas','Galletas grandes','',['Red velvet','Nido','Oreo','Chispas de chocolate','Rellena de cheesecake','Rellena de pie de limón','Rellena de Nutella'].map(x=>[x,x.startsWith('Rellena')?12:8])]],
+T=['Clásico','Oreo','Nutella','Nutella y oreo','Dulce de leche','Nutefresa','Chocolate','Frutos rojos','Mix chocolate y oreo'],
+// roles grandes sueltos: solo pasó Nutella y Nutella con fresa
+GR={Nutella:15,Nutefresa:18},
+K=[['pk_clasico','4 clásicos grandes','Caja de 4 roles clásicos grandes',35],['pk_top','4 grandes con topping','Caja de 4 roles grandes con topping (chocolate, oreo, frutos rojos)',55],['pk_mini','4 mini con topping','Caja de 4 mini roles con topping',35],['pk_seis','6 clásicos','Caja de 6 roles clásicos',55]],
+TS=[['Red velvet','#a3202f'],['Vainilla','#f0cf85'],['Chocolate','#54291a'],['Zanahoria','#c9772f'],['Tres leches','#f7e3b4'],['Chispas de chocolate','#e6bd78','#4a2114']],
+TR=[['Crema de Oreo','#d9d3d3','#2b2224'],['Fresas con crema','#fff3ee','#e0263f'],['Manjar Nestlé','#b8691f'],['Crema moca','#a57a5a'],['Cheesecake','#fff0bf'],['Crema de maracuyá','#f7b51d','#33231a'],['Mermelada de mora con crema','#6d1646','#fff3ee'],['Crema pastelera','#f8d765'],['Crema de chocolate','#6b3520'],['Crema de Bon o Bon','#d79a55','#6b3a1c'],['Durazno con crema','#fff1e0','#f59a2c'],['Frosting de queso crema','#fffaf0']],
+TD=[['t_fresas','Con fresas'],['t_perlas','Letras y perlas'],['t_verde','De color'],['t_oro','Dorada'],['t_mariposa','Blanca con relieve']];
 const P={};E.concat(S).forEach(([i,n,l,p])=>P[i]={n:`${n} (${l} unidades)`,c:n,l,o:[['',p]],ev:1});C.forEach(([i,n,,o])=>P[i]={n,o});
-P.rol={n:'Rol de canela',img:'e_roles',o:['Mini','Grande'].flatMap(z=>T.map((t,k)=>[`${z.toLowerCase()}, ${t.toLowerCase()}`,z=='Mini'?(k?8:5):null]))};
+P.rol={n:'Rol de canela',img:'e_roles',o:['Mini','Grande'].flatMap(z=>T.map((t,k)=>[`${z.toLowerCase()}, ${t.toLowerCase()}`,z=='Mini'?(k==8?null:k?8:5):GR[t]??null]))};
+K.forEach(([i,,n,p])=>P[i]={n,o:[['',p]]});
+P.torta={n:'Torta personalizada',o:TD.flatMap(([m,d])=>TS.flatMap(([s])=>TR.map(([x])=>[`bizcocho de ${s.toLowerCase()}, relleno de ${x.charAt(0).toLowerCase()+x.slice(1)}, decoración ${d.toLowerCase()}`,null,m])))};
 const bs=n=>'Bs '+n.toLocaleString('es-BO'),pz=p=>p==null?'A confirmar':bs(p);
 let cart={},gente=50;
-try{const g=JSON.parse(localStorage.fabiana||'{}');for(const k in g){const[i,o]=k.split('|');if(P[i]?.o[o]&&Number.isInteger(g[k])&&g[k]>0&&g[k]<100)cart[k]=g[k]}}catch{}
-const suma=(i,o,d)=>{const k=i+'|'+o,q=Math.min(99,(cart[k]||0)+d);q>0?cart[k]=q:delete cart[k];try{localStorage.fabiana=JSON.stringify(cart)}catch{}pinta()};
-const lin=()=>Object.entries(cart).map(([k,q])=>{const[i,o]=k.split('|'),p=P[i],[on,pr]=p.o[o];return{i,o:+o,q,p,on,pr,t:p.n+(on?`, ${on.toLowerCase()}`:'')}});
+try{const g=JSON.parse(localStorage.fabiana2||'{}');for(const k in g){const[i,o]=k.split('|');if(P[i]?.o[o]&&Number.isInteger(g[k])&&g[k]>0&&g[k]<100)cart[k]=g[k]}}catch{}
+const suma=(i,o,d)=>{const k=i+'|'+o,q=Math.min(99,(cart[k]||0)+d);q>0?cart[k]=q:delete cart[k];try{localStorage.fabiana2=JSON.stringify(cart)}catch{}pinta()};
+const lin=()=>Object.entries(cart).map(([k,q])=>{const[i,o]=k.split('|'),p=P[i],[on,pr]=p.o[o];return{i,o:+o,q,p,on,pr,t:p.n+(on?`, ${i=='torta'?on:on.toLowerCase()}`:''),m:p.o[o][2]||p.img||i}});
 
 // momentos
 const M=[['1','Mousse de frutilla','Un antojo para vos.','mousse',0,'#fff6dc'],['8','Rosca de rollos de canela','Alcanza para 6 a 8 personas.','rosca',0,'#eda13f','#46221a'],['20','Torta tres leches','Alcanza para 15 a 20 personas.','tresleches',0,'#e9b6de'],['50','Fresas en chocolate','La bandeja trae 50, listas para tu fiesta.','e_fresas',0,'#c11c80','#ffd98a','#fff']];
@@ -256,10 +309,24 @@ $$('#vit select').forEach(s=>s.onchange=()=>{const a=s.closest('.pz'),p=P[s.data
 
 // roles
 let tam=0,topi=0;$('#top').innerHTML=T.map((t,k)=>`<button data-k="${k}">${t}</button>`).join('');
-const rol=()=>{$$('#tam button').forEach((b,k)=>b.setAttribute('aria-pressed',k==tam));$$('#top button').forEach((b,k)=>b.setAttribute('aria-pressed',k==topi));const n=tam*8+topi,p=P.rol.o[n][1];$('#addrol').dataset.add='rol|'+n;$('#addrol').textContent=p==null?'Agregar, precio a confirmar':'Agregar por '+bs(p)};
+const rol=()=>{$$('#tam button').forEach((b,k)=>b.setAttribute('aria-pressed',k==tam));$$('#top button').forEach((b,k)=>b.setAttribute('aria-pressed',k==topi));const n=tam*T.length+topi,p=P.rol.o[n][1];$('#addrol').dataset.add='rol|'+n;$('#addrol').textContent=p==null?'Agregar, precio a confirmar':'Agregar por '+bs(p)};
 $$('#tam button').forEach((b,k)=>b.onclick=()=>{tam=k;rol()});$$('#top button').forEach((b,k)=>b.onclick=()=>{topi=k;rol()});rol();
+$('#packs').innerHTML=K.map(([i,n,,p])=>`<button class="pack" data-add="${i}|0"><span><img loading="lazy" src="img/${i}.webp" alt=""><i class="mas" aria-hidden="true">+</i></span><b>${n}</b><strong class="pre">${bs(p)}</strong></button>`).join('');
 
-document.addEventListener('click',e=>{if(e.target.id=='azar'){[...E].sort(()=>Math.random()-.5).slice(0,5).forEach(x=>suma(x[0],0,1));return}const b=e.target.closest('[data-add]');if(!b)return;const[i,o]=b.dataset.add.split('|');suma(i,o,1);if(b.matches('.btn')){const t=b.textContent;if(!b.dataset.t){b.dataset.t=t;b.textContent='Agregado';setTimeout(()=>{b.id=='addrol'?rol():b.textContent=t;delete b.dataset.t},900)}}else if(b.matches('.mas')){b.textContent='✓';setTimeout(()=>b.textContent='+',800)}});
+// tortas personalizadas
+let ts=0,tr=1,td=0;const chip=([n,c])=>`<button><i style="background:${c}"></i>${n}</button>`;
+$('#tsab').innerHTML=TS.map(chip).join('');$('#trel').innerHTML=TR.map(chip).join('');
+$('#tfo').innerHTML=TD.map(([i,n],k)=>`<img ${k?'loading="lazy"':''} src="img/${i}.webp" alt="Torta: ${n.toLowerCase()}">`).join('');
+$('#tdec').innerHTML=TD.map(([i,n])=>`<button><img loading="lazy" src="img/${i}.webp" alt="">${n}</button>`).join('');
+$('#corte').innerHTML='<u></u><s></s><em></em><s></s><em></em><s></s>';
+const torta=()=>{const co=$('#corte'),[sn,sc,sp]=TS[ts],[rn,rc,rp]=TR[tr];[['#tsab',ts],['#trel',tr],['#tdec',td]].forEach(([q,v])=>$$(q+' button').forEach((b,k)=>b.setAttribute('aria-pressed',k==v)));
+ $$('#tfo img').forEach((m,k)=>m.classList.toggle('on',k==td));
+ for(const[k,v]of Object.entries({'--s':sc,'--sp':sp||'#0000','--r':rc,'--rp':rp||'#0000'}))co.style.setProperty(k,v);
+ co.classList.remove('arma2');void co.offsetWidth;co.classList.add('arma2');
+ $('#tdice').innerHTML=`<b>${sn}</b> con ${rn.charAt(0).toLowerCase()+rn.slice(1)}`;$('#addtorta').dataset.add='torta|'+(td*TS.length*TR.length+ts*TR.length+tr)};
+$$('#tsab button').forEach((b,k)=>b.onclick=()=>{ts=k;torta()});$$('#trel button').forEach((b,k)=>b.onclick=()=>{tr=k;torta()});$$('#tdec button').forEach((b,k)=>b.onclick=()=>{td=k;torta()});torta();
+
+document.addEventListener('click',e=>{if(e.target.id=='azar'){[...E].sort(()=>Math.random()-.5).slice(0,5).forEach(x=>suma(x[0],0,1));return}const b=e.target.closest('[data-add]');if(!b)return;const[i,o]=b.dataset.add.split('|');suma(i,o,1);if(b.matches('.btn')){const t=b.textContent;if(!b.dataset.t){b.dataset.t=t;b.textContent='Agregado';setTimeout(()=>{b.id=='addrol'?rol():b.textContent=t;delete b.dataset.t},900)}}else if(b.matches('.pack')){const m=b.querySelector('.mas');m.textContent='✓';setTimeout(()=>m.textContent='+',800)}else if(b.matches('.mas')){b.textContent='✓';setTimeout(()=>b.textContent='+',800)}});
 
 function pinta(){
  const L=lin(),tot=L.reduce((a,l)=>a+(l.pr||0)*l.q,0),nc=L.some(l=>l.pr==null),ev=L.filter(l=>l.p.ev),un=ev.reduce((a,l)=>a+l.p.l*l.q,0);
@@ -272,7 +339,7 @@ function pinta(){
   ev.forEach(l=>{let x=c.querySelector(`[data-i="${l.i}"]`);if(!x){x=document.createElement('div');x.className='puesto';x.dataset.i=l.i;x.innerHTML=`<img src="img/${l.i}.webp" alt="${l.p.c}"><b></b>`;c.append(x)}x.lastChild.textContent='×'+l.q;x.lastChild.hidden=l.q<2})}
  const r=un/gente;$('#cuenta').textContent=un?`${un} bocaditos: ${r.toLocaleString('es-BO',{maximumFractionDigits:1})} por invitado`:'Tocá un bocadito y cae acá';
  $$('.plato').forEach(b=>{const q=cart[b.dataset.i+'|0'];b.classList.toggle('si',!!q);b.querySelector('i').textContent=q||'+'});
- $('#lineas').innerHTML=L.length?L.map(l=>`<div class="ln"><img src="img/${l.p.img||l.i}.webp" alt=""><div>${l.t}<br><small>${l.pr==null?'A confirmar':bs(l.pr*l.q)}</small></div><div class="q"><button type="button" data-q="-1" data-k="${l.i}|${l.o}" aria-label="Quitar uno de ${l.t}">−</button><b>${l.q}</b><button type="button" data-q="1" data-k="${l.i}|${l.o}" aria-label="Sumar uno de ${l.t}">+</button></div></div>`).join(''):'<p>Todavía no agregaste nada.</p>';
+ $('#lineas').innerHTML=L.length?L.map(l=>`<div class="ln"><img src="img/${l.m}.webp" alt=""><div>${l.t}<br><small>${l.pr==null?'A confirmar':bs(l.pr*l.q)}</small></div><div class="q"><button type="button" data-q="-1" data-k="${l.i}|${l.o}" aria-label="Quitar uno de ${l.t}">−</button><b>${l.q}</b><button type="button" data-q="1" data-k="${l.i}|${l.o}" aria-label="Sumar uno de ${l.t}">+</button></div></div>`).join(''):'<p>Todavía no agregaste nada.</p>';
  $('#tot').textContent=bs(tot);$('#nota').hidden=!nc}
 $('#lineas').onclick=e=>{const b=e.target.closest('[data-q]');if(b){const[i,o]=b.dataset.k.split('|');suma(i,o,+b.dataset.q)}};
 const dlg=$('#dlg'),f=$('#form'),hoy=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
